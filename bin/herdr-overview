@@ -14,8 +14,8 @@
 #                               #   "local" matches the local session; a workspace
 #                               #   specifier matches its id or label on each machine.
 #
-# As a Herdr plugin (herdr plugin install jlapenna/herdr-overview), the manifest's
-# actions pass --action, which scopes the grid to the invoking workspace.
+# See README.md for installation. Workspace-specific plugin actions pass
+# --action to scope the grid to the invoking workspace.
 #
 # Close the tab to stop. A background controller notices, and in live mode
 # resets every agent's terminal to its own pane's size before exiting.

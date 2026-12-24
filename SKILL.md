@@ -5,7 +5,7 @@ description: "Open, inspect, and manage the herdr-overview grid: one cell per co
 
 # herdr-overview
 
-Repo: <https://github.com/jlapenna/herdr-overview> — a [Herdr plugin](https://herdr.dev/docs/plugins/). Install it with `herdr plugin install jlapenna/herdr-overview` (actions + marketplace discoverable) or as a plain CLI with `install -m 0755 bin/herdr-overview ~/.local/bin/`.
+This guide covers existing installations. For new installations, follow the [README](https://github.com/jlapenna/herdr-overview#readme) for the maintained plugin and skill in `jlapenna/dev`.
 
 `herdr-overview` opens a Herdr tab containing one pane per detected coding agent, across the local Herdr session and every enabled saved machine (`herdr machine list`). The grid auto-follows agents as they start and exit.
 
